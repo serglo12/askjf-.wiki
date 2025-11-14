@@ -1,5 +1,5 @@
 
-### ✔️ Desarrollo del código
+## Desarrollo del código
 
 En este sprint se ha realizado un progreso significativo en la implementación del sistema multijugador, el desarrollo de funcionalidades críticas para la plataforma y la mejora general de la estructura y presentación del proyecto. Esto resulta en una versión más completa, modular, estable y coherente, tanto a nivel visual como funcional.
 
