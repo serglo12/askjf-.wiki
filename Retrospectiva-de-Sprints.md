@@ -1,10 +1,10 @@
 Durante este sprint, nos hemos centrado en avanzar de forma significativa en el desarrollo del sistema multijugador de la plataforma. El trabajo realizado ha permitido dar un salto considerable en complejidad técnica, integrando comunicación en tiempo real, salas de espera dinámicas, sincronización simultánea de acciones y herramientas administrativas para la gestión interna del sistema.  
+
 Además, se ha trabajado en la mejora visual y estructural de la interfaz, la reorganización del código para hacerlo más modular, la documentación técnica y la creación de pruebas unitarias que aumentan la estabilidad del proyecto.  
+
 Estos avances fortalecen la plataforma y la acercan hacia su visión final de convertirse en un sistema de juegos totalmente funcional y coherente, capaz de gestionar múltiples usuarios interactuando de forma simultánea.
 
 ---
-
-### Aportaciones del equipo
 
 **Román** ha desempeñado un papel esencial en el desarrollo del núcleo técnico del sistema multijugador. Su trabajo ha comenzado por la creación de las salas de espera, permitiendo que los jugadores puedan agruparse, esperar rivales y coordinar sus partidas. Este componente ha requerido diseñar rutas específicas, gestionar el estado de las salas y estudiar diferentes librerías para manejar comunicación en tiempo real. 
 Además, ha implementado la base del sistema de chat dentro de las salas, permitiendo enviar y recibir mensajes entre jugadores y coordinando acciones simultáneas como apuestas, movimientos y resultados, y todo lo mencionado lo utilizó para hacer el Coinflip multijugador, y conseguir finalmente el primer juego en este modo.
