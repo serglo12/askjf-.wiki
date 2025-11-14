@@ -7,16 +7,19 @@ Estos avances fortalecen la plataforma y la acercan hacia su visión final de co
 ---
 
 **Román** ha desempeñado un papel esencial en el desarrollo del núcleo técnico del sistema multijugador. Su trabajo ha comenzado por la creación de las salas de espera, permitiendo que los jugadores puedan agruparse, esperar rivales y coordinar sus partidas. Este componente ha requerido diseñar rutas específicas, gestionar el estado de las salas y estudiar diferentes librerías para manejar comunicación en tiempo real. 
-Además, ha implementado la base del sistema de chat dentro de las salas, permitiendo enviar y recibir mensajes entre jugadores y coordinando acciones simultáneas como apuestas, movimientos y resultados, y todo lo mencionado lo utilizó para hacer el Coinflip multijugador, y conseguir finalmente el primer juego en este modo.
-Esto ha sido la base para que los demás integrantes del proyecto sean capaces de comenzar a desarrollar sus respectivos juegos en modo multijugador. 
+
+Además, ha implementado la base del sistema de chat dentro de las salas, permitiendo enviar y recibir mensajes entre jugadores y coordinando acciones simultáneas como apuestas, movimientos y resultados, y todo lo mencionado lo utilizó para hacer el Coinflip multijugador, y conseguir finalmente el primer juego en este modo. Esto ha sido la base para que los demás integrantes del proyecto sean capaces de comenzar a desarrollar sus respectivos juegos en modo multijugador. 
+
 También se ha encargado del desarrollo del panel de administrador, añadiendo funciones avanzadas como visualizar información interna de los usuarios, editar sus datos o eliminarlos del sistema.  
+
 Por último, ha gestionado el despliegue en PythonAnywhere, un proceso especialmente complejo este sprint debido a inconsistencias en dependencias, versiones y librerías necesarias para el multijugador, resolviendo todos los problemas hasta completar la instalación.
 
 ---
 
-**Jesús** ha trabajado en la mejora estructural, visual y funcional de la plataforma, realizando un trabajo profundo sobre la interfaz y la organización de los archivos del proyecto.  
-Ha rediseñado completamente las páginas de inicio de sesión y registro, modernizando su aspecto y facilitando la interacción del usuario. También ha reestructurado el Dashboard para integrar en él las nuevas salas multijugador, consiguiendo una entrada más ordenada y coherente para los juegos.  
+**Jesús** ha trabajado en la mejora estructural, visual y funcional de la plataforma, realizando un trabajo profundo sobre la interfaz y la organización de los archivos del proyecto.  Ha rediseñado completamente las páginas de inicio de sesión y registro, modernizando su aspecto y facilitando la interacción del usuario. También ha reestructurado el Dashboard para integrar en él las nuevas salas multijugador, consiguiendo una entrada más ordenada y coherente para los juegos.  
+
 Además, ha integrado el panel de administrador dentro del perfil de superusuario, logrando que las herramientas administrativas sean accesibles desde un único punto del sistema. Ha actualizado sus estilos para que encajen perfectamente con el resto de la web, mejorando la uniformidad visual del proyecto.  
+
 Ha añadido el logo a la página principal, implementado las páginas de Política de Privacidad y Términos de Uso y mostrado enlaces hacia ellas en la página de registro. Asimismo, ha trabajado en la actualización de los textos legales.  
 En cuanto a la estructura del proyecto, ha separado elementos comunes de las plantillas HTML para lograr una mayor modularidad y ha reorganizado endpoints y templates para aportar claridad y orden al backend, haciendo el sistema más mantenible y escalable.
 
@@ -27,13 +30,14 @@ En cuanto a la estructura del proyecto, ha separado elementos comunes de las pla
 ---
 
 **Sergio** ha desarrollado la versión multijugador de la Ruleta. Esto ha implicado la sincronización de apuestas entre jugadores, la gestión del chat dentro de cada sala, la coordinación de la animación de la bola en tiempo real y la actualización simultánea de resultados y saldos.  
-Además, ha desarrollado varios tests unitarios para garantizar la estabilidad del backend y la integridad del comportamiento de las funcionalidades principales
+Además, ha desarrollado varios tests unitarios para garantizar la estabilidad del backend y la integridad del comportamiento de las funcionalidades principales.
+
 A nivel de GitHub, ha elaborado la Revisión Técnica Formal (RTF) de las historias de usuario del grupo Scrabble, contribuyendo al rigor metodológico del proyecto y apoyando el trabajo de otros equipos.
 
 ---
 
-**Joan** ha sido el responsable de implementar el modo multijugador del Blackjack. Su aportación ha incluido diseñar la sincronización de cartas, turnos, decisiones de los jugadores y comportamiento del crupier en tiempo real, asegurando que todos los usuarios vean el mismo estado en cada momento.  
-También ha garantizado que el saldo se actualice de forma coherente entre jugadores y que las mecánicas visuales respondan correctamente en cada round de la partida, además de integrarlo en las salas y conseguir crear el chat dentro de la página específica del Blackjack.
+**Joan** ha sido el responsable de implementar el modo multijugador del Blackjack. Su aportación ha incluido diseñar la sincronización de cartas, turnos, decisiones de los jugadores y comportamiento del crupier en tiempo real, asegurando que todos los usuarios vean el mismo estado en cada momento. También ha garantizado que el saldo se actualice de forma coherente entre jugadores y que las mecánicas visuales respondan correctamente en cada round de la partida, además de integrarlo en las salas y conseguir crear el chat dentro de la página específica del Blackjack.
+
 En la parte documental, ha realizado la RTF de la revisión, retrospectiva y planificación de los sprints del proyecto Veneris, contribuyendo a mantener un estándar técnico adecuado en la documentación entregada.
 
 ---
