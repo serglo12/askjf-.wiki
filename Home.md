@@ -76,8 +76,8 @@ En este sprint se han dado bastantes avances en cuanto a organización y distrib
 * Se han vuelto a añadir las pruebas unitarias de los juegos(Blackjack, Ruleta, Coinflip, Carreras de caballos, Slots) y de funcionalidades principales, como pueden ser el inicio de sesión y el registro de un nuevo usuario, aunque esta vez ha sido a nivel de código,  para comprobar si las funciones más importantes funcionan como se esperaba. Esto permite detectar errores de forma temprana y asegurar consistencia en futuras ampliaciones. Estos tests se encuentran dentro del código del proyecto, en una carpeta llamada tests. 
 
 * Finalmente hemos realizado la Revisión Técnica Formal (RTF) de: 
-- Las historias de Usuario de Scrabble. 
-- La estión de riesgos de Feudalia.
-- La revisión, retrospectiva y planificación de sprints de Veneris.
+   - Las historias de Usuario de Scrabble. 
+   - La estión de riesgos de Feudalia.
+   - La revisión, retrospectiva y planificación de sprints de Veneris.
 
 
