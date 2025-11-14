@@ -5,7 +5,9 @@ En este sprint se ha realizado un progreso significativo en la implementación d
 
 
 **Integración y creación del modo multijugador (Ruleta, Blackjack y Coinflip)**  
+
 En este sprint se ha trabajado principalmente en la adaptación de varios juegos principales a la modalidad multijugador. Este proceso ha incluido:  
+
 - Implementación de un sistema de salas de espera para coordinar la entrada de jugadores.  
 - Sincronización de movimientos y acciones en tiempo real para asegurar consistencia entre todos los clientes conectados.  
 - Incorporación de un sistema de chat integrado en cada sala, permitiendo comunicación directa entre jugadores.  
@@ -17,6 +19,7 @@ Estos avances han permitido que Ruleta, Blackjack y Coinflip dispongan ya de sus
 ---
 
 **Desarrollo del sistema de salas y rutas asociadas al multijugador**  
+
 Se ha trabajado a nivel backend en:  
 - Definir y estructurar las rutas responsables de crear, gestionar y eliminar salas.  
 - Estudiar y evaluar distintas librerías para gestión de eventos en tiempo real.  
@@ -26,13 +29,16 @@ Se ha trabajado a nivel backend en:
 ---
 
 **Avances en Carreras de Caballos multijugador**  
+
 Se ha comenzado la adaptación del juego Carreras de Caballos al entorno multijugador, incluyendo la integración de salas y primeros mecanismos de sincronización.
 Aunque no ha sido posible finalizar completamente el modo multijugador, se ha dejado la base funcional preparada para completarlo en el siguiente sprint (no está disponible en github todavía porque la versión daba problemas al proyecto general).
 
 ---
 
 **Implementación del panel de administrador y mejoras relacionadas**
+
 Durante el sprint se ha trabajado en la consolidación del panel de control para superusuarios:  
+
 - Visualización de información relevante sobre usuarios y actividad de la plataforma.  
 - Posibilidad de editar datos de usuarios o eliminarlos.  
 - Integración del panel en la página de perfil para superusuarios.
@@ -41,6 +47,7 @@ Durante el sprint se ha trabajado en la consolidación del panel de control para
 ---
 
 **Mejoras visuales y estructurales en la plataforma**  
+
 Se han llevado a cabo diversas mejoras orientadas a mejorar la coherencia visual, modularidad y funcionalidad del front-end:  
 - Rediseño de las páginas de inicio de sesión y registro.  
 - Reestructuración de la disposición del Dashboard e integración de las salas multijugador dentro de él.  
@@ -59,7 +66,6 @@ Finalmente, se ha trabajado en la actualización del proyecto en PythonAnywhere:
 - La instalación ha sido más costosa de lo habitual debido a inconsistencias en dependencias y librerías.
 - Se ha realizado una revisión completa para asegurar la compatibilidad de las librerías usadas por el sistema multijugador y el backend general.
 
--- 
 
 ## Gestión del Proyecto en GitHub
 
